@@ -1,0 +1,11 @@
+{
+  "metric": "GRAPH",
+  "n": 300,
+  "p": 10,
+  "radius": 51,
+  "proven_lb": 51,
+  "proven_optimal_blind": true,
+  "mode": "BW_PCENTER_PRISM",
+  "elapsed_sec": 0.461769,
+  "centers": [22,24,43,97,180,193,214,234,296,299]
+}

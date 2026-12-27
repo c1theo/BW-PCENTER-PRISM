@@ -1,0 +1,144 @@
+{
+  "pillar_name": "BW-PCENTER-PRISM",
+  "problem": "Vertex p-Center Min-Max Bottleneck Facility Location",
+  "benchmark_registry": "Official Beasley OR-Library pmed1..40 (40) + Large-Scale TSPLIB u1060/rl1323/u1817 (15)",
+  "n_instances": 55,
+  "part_a_ablation": {
+    "total_runs": 880,
+    "paired_trials_per_comparison": 220,
+    "arm_summary": {
+      "Gonzalez_2Approx_Greedy": {
+        "n_runs": 220,
+        "mean_gap_pct": 38.30022833466452,
+        "median_gap_pct": 36.36363636363637,
+        "max_gap_pct": 66.66666666666666,
+        "exact_opt_hits": 0,
+        "exact_opt_rate_pct": 0.0,
+        "mean_elapsed_sec": 0.0017704136363636365
+      },
+      "Bottleneck_1Swap_LS": {
+        "n_runs": 220,
+        "mean_gap_pct": 12.568860319247495,
+        "median_gap_pct": 11.76470588235294,
+        "max_gap_pct": 38.46153846153847,
+        "exact_opt_hits": 15,
+        "exact_opt_rate_pct": 6.818181818181818,
+        "mean_elapsed_sec": 0.046010045454545456
+      },
+      "Parametric_Tabu_NoWeight_NoKernel_NoPR": {
+        "n_runs": 220,
+        "mean_gap_pct": 3.0120980234127375,
+        "median_gap_pct": 0.0,
+        "max_gap_pct": 20.0,
+        "exact_opt_hits": 120,
+        "exact_opt_rate_pct": 54.54545454545455,
+        "mean_elapsed_sec": 0.23617817727272727
+      },
+      "BW_PCENTER_PRISM": {
+        "n_runs": 220,
+        "mean_gap_pct": 1.216052297695125,
+        "median_gap_pct": 0.0,
+        "max_gap_pct": 20.0,
+        "exact_opt_hits": 178,
+        "exact_opt_rate_pct": 80.9090909090909,
+        "mean_elapsed_sec": 0.19627139999999998
+      }
+    },
+    "wilcoxon_vs_baselines": {
+      "Gonzalez_2Approx_Greedy": {
+        "n_pairs": 220,
+        "wins": 220,
+        "ties": 0,
+        "losses": 0,
+        "mean_gap_reduction_pct": 37.084176036969396,
+        "wilcoxon_stat": 24310.0,
+        "p_value_one_sided": 3.7710804086866045e-38,
+        "significant_p_lt_0_01": true
+      },
+      "Bottleneck_1Swap_LS": {
+        "n_pairs": 220,
+        "wins": 187,
+        "ties": 33,
+        "losses": 0,
+        "mean_gap_reduction_pct": 11.352808021552368,
+        "wilcoxon_stat": 17578.0,
+        "p_value_one_sided": 9.697991739530553e-33,
+        "significant_p_lt_0_01": true
+      },
+      "Parametric_Tabu_NoWeight_NoKernel_NoPR": {
+        "n_pairs": 220,
+        "wins": 80,
+        "ties": 136,
+        "losses": 4,
+        "mean_gap_reduction_pct": 1.796045725717613,
+        "wilcoxon_stat": 3457.5,
+        "p_value_one_sided": 4.348186389995863e-14,
+        "significant_p_lt_0_01": true
+      }
+    },
+    "unanimous_wilcoxon_p_lt_0_01": true,
+    "max_wilcoxon_p_value": 4.348186389995863e-14
+  },
+  "part_b_push": {
+    "n_instances": 55,
+    "exact_opt_hits": 55,
+    "exact_opt_rate_pct": 100.0,
+    "proven_blind_hits": 35,
+    "proven_blind_rate_pct": 63.63636363636363,
+    "mean_gap_pct": 0.0,
+    "max_gap_pct": 0.0,
+    "total_radius_drift": 0,
+    "wall_sec": 131.253,
+    "combined_55_cert_sha256": "98e3e2f85749cc399037a4dee7121dc0c1c75f446ee7333c0241dc53c6078059",
+    "suite_summary": [
+      {
+        "suite": "ORLIB_PMED_40",
+        "metric": "GRAPH",
+        "n_instances": 40,
+        "exact_opt_hits": 40,
+        "exact_opt_rate_pct": 100.0,
+        "proven_blind_hits": 34,
+        "proven_blind_rate_pct": 85.0,
+        "mean_gap_pct": 0.0,
+        "max_gap_pct": 0.0,
+        "mean_elapsed_sec": 0.5416492500000001
+      },
+      {
+        "suite": "TSPLIB_U1060",
+        "metric": "EUC2D",
+        "n_instances": 5,
+        "exact_opt_hits": 5,
+        "exact_opt_rate_pct": 100.0,
+        "proven_blind_hits": 1,
+        "proven_blind_rate_pct": 20.0,
+        "mean_gap_pct": 0.0,
+        "max_gap_pct": 0.0,
+        "mean_elapsed_sec": 3.3519883999999998
+      },
+      {
+        "suite": "TSPLIB_RL1323",
+        "metric": "EUC2D",
+        "n_instances": 5,
+        "exact_opt_hits": 5,
+        "exact_opt_rate_pct": 100.0,
+        "proven_blind_hits": 0,
+        "proven_blind_rate_pct": 0.0,
+        "mean_gap_pct": 0.0,
+        "max_gap_pct": 0.0,
+        "mean_elapsed_sec": 4.0079398
+      },
+      {
+        "suite": "TSPLIB_U1817",
+        "metric": "EUC2D",
+        "n_instances": 5,
+        "exact_opt_hits": 5,
+        "exact_opt_rate_pct": 100.0,
+        "proven_blind_hits": 0,
+        "proven_blind_rate_pct": 0.0,
+        "mean_gap_pct": 0.0,
+        "max_gap_pct": 0.0,
+        "mean_elapsed_sec": 4.0188974
+      }
+    ]
+  }
+}

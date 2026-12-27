@@ -1,0 +1,11 @@
+{
+  "metric": "EUC2D",
+  "n": 1323,
+  "p": 20,
+  "radius": 2016,
+  "proven_lb": 1472,
+  "proven_optimal_blind": false,
+  "mode": "BW_PCENTER_PRISM",
+  "elapsed_sec": 4.007827,
+  "centers": [57,103,141,166,176,184,252,281,289,300,483,542,603,681,769,811,913,1033,1152,1251]
+}

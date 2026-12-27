@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "BW-PCENTER-PRISM: Clean-Room Native C++20/OpenMP Solver for the Vertex p-Center Problem"
+message: "If you use this software or verified certificates, please cite this work."
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: BespokeWorks AI Ltd
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+repository-code: "https://github.com/c1theo/BW-PCENTER-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+date-released: "2026-12-27"
+version: "1.0.0"
